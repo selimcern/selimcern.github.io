@@ -5,7 +5,7 @@ permalink: /presentation/
 ---
 **Topic:** Internet Shutdowns in Gaza: How a Network Goes Dark
 
-**Slides:** The slides will be uploaded here one day before my presentation.
+**Slides:** [Download my slides (PDF)](/slides.pdf)
 
 **Sources**
 1. Access Now, Palestine Unplugged: [accessnow.org/publication/palestine-unplugged](https://www.accessnow.org/publication/palestine-unplugged/)
